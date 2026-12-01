@@ -71,7 +71,9 @@
     
 - **[Tomcat: Herramientas de administración Manager y Host Manager](./Tomcat_Herramientas_de_administración_Manager_y_Host_Manager.pdf)**
   - **Descripción:** Herramientas de administración y host manager
- 
+  - 
+- **[Tomcat: Pruebas de funcionamiento y rendimiento](./Tomcat_Pruebas_de_funcionamiento_y_rendimiento.pdf)**
+  - **Descripción:** Funcionamiento y rendimiento
 
 # UNIDAD 5
 
