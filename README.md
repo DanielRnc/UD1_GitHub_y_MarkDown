@@ -68,6 +68,10 @@
 
 - **[Tomcat: Configuración de seguridad en Tomcat](./Tomcat_Configuración_de_seguridad_en_Tomcat.pdf)**
   - **Descripción:** Usuarios, acceso al Manager y HTTPS en Tomcat.
+    
+- **[Tomcat: Herramientas de administración Manager y Host Manager](./Tomcat_Herramientas_de_administración_Manager_y_Host_Manager.pdf)**
+- **Descripción:** Herramientas de administración y host manager
+ 
 
 # UNIDAD 5
 
